@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priscila Maciel | Arquitetura & Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVEGAÇÃO -->
+<nav>
+  <ul class="nav-center" id="navDots">
+    <li><a href="#projetos" class="nav-link" data-section="projetos">Projetos</a></li>
+    <li><a href="#sobre" class="nav-link" data-section="sobre">Sobre</a></li>
+    <li><a href="#depoimentos" class="nav-link" data-section="depoimentos">Depoimentos</a></li>
+    <li><a href="#contato" class="nav-link" data-section="contato">Contato</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+    <span class="hb-line hb-line--long"></span>
+    <span class="hb-line hb-line--mid"></span>
+    <span class="hb-line hb-line--short"></span>
+  </button>
+</nav>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+<div class="drawer" id="drawer">
+  <button class="drawer-close" id="drawerClose" aria-label="Fechar menu" onclick="closeDrawer()">✕</button>
+  <div class="drawer-eyebrow">Menu</div>
+  <div class="drawer-nav">
+    <a href="#projetos" class="drawer-link" onclick="closeDrawer()">Projetos</a>
+    <a href="#sobre" class="drawer-link" onclick="closeDrawer()">Sobre</a>
+    <a href="#depoimentos" class="drawer-link" onclick="closeDrawer()">Depoimentos</a>
+    <a href="#contato" class="drawer-link" onclick="closeDrawer()">Contato</a>
+  </div>
+  <div class="drawer-footer">
+    <span>(27) 99279-2600</span>
+    <span>Grande Vitória · ES</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-number">XV</div>
+  <div class="hero-left">
+    <div class="hero-identity">
+      <div class="hero-eyebrow">Arquitetura & Design de Interiores</div>
+      <div class="hero-logo-name">Priscila <span>·</span> Maciel</div>
+      <div class="hero-logo-line"></div>
+      <div class="hero-credentials">
+        <div class="hero-tipo">Alto Padrão · Residencial · Corporativo</div>
+        <div class="hero-divider"></div>
+        <div class="hero-premio">
+          <span class="premio-icon">✦</span>
+          <span class="premio-nome">CASACOR Espírito Santo</span>
+          <span class="premio-ano">2026</span>
+        </div>
+        <div class="hero-premio">
+          <span class="premio-icon">✦</span>
+          <span class="premio-nome">Prêmio Atualizza Romanzza</span>
+          <span class="premio-ano">2025</span>
+        </div>
+        <div class="hero-premio">
+          <span class="premio-icon">✦</span>
+          <span class="premio-nome">Prêmio Top Club Experience</span>
+          <span class="premio-ano">2025</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a href="#projetos" class="btn-primary">Ver Portfólio</a>
+      <a href="#contato" class="btn-outline">Iniciar Projeto</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img class="hero-photo" id="hero-img" src="public/Foto%20insta%20priscila%20arquitetura.jpg" alt="Priscila Maciel - Arquiteta">
+    <div class="hero-photo-overlay"></div>
+    <div class="hero-project-tag">
+      <span class="tag-label">Projeto em destaque</span>
+      <span class="tag-title">Residência Pedreira</span>
+      <span class="tag-meta">Vitória · 2024</span>
+    </div>
+  </div>
+  <!-- <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Rolar
+  </div> -->
+</section>
+
+<!-- TRÍPTICO DE IMAGENS -->
+<section class="triptych">
+  <div class="triptych-img">
+    <img src="public/exemplo%201/SaveClip.App_669829934_18581054071051231_5601509764511436306_n.jpg" alt="">
+  </div>
+  <div class="triptych-img">
+    <img src="public/exemplo%201/SaveClip.App_670348712_18581054098051231_5000548187495357446_n.jpg" alt="">
+  </div>
+  <div class="triptych-img">
+    <img src="public/exemplo%201/SaveClip.App_671191101_18581054080051231_4841099227377279074_n.jpg" alt="">
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="projects" id="projetos">
+  <div class="projects-header">
+    <div>
+      <div class="section-eyebrow">Obras Selecionadas</div>
+      <h2 class="section-title">Portfólio <em></em></h2>
+    </div>
+    <div class="projects-meta">Projetos realizados<br>Grande Vitória · ES</div>
+  </div>
+  <div class="filter-tabs">
+    <button class="filter-tab active" onclick="filterTab(this)">Todos</button>
+    <button class="filter-tab" onclick="filterTab(this)">Residencial</button>
+    <button class="filter-tab" onclick="filterTab(this)">Comercial</button>
+    <button class="filter-tab" onclick="filterTab(this)">Hotelaria</button>
+    <button class="filter-tab" onclick="filterTab(this)">Interiores</button>
+  </div>
+  <div class="gallery-grid"></div>
+  <div class="gallery-more">
+    <a href="#contato" class="btn-outline">Ver Todos os Projetos</a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="about-img-wrap">
+    <img class="about-photo" id="about-img" src="public/foto_evento.jpg" alt="Priscila Maciel">
+    <div class="about-frame"></div>
+  </div>
+  <div class="about-text">
+    <div class="section-eyebrow">Sobre a Arquiteta</div>
+    <h2 class="section-title">Uma visão<br><em>além das</em><br>paredes</h2>
+    <p>Formada em Arquitetura pela faculdade da UFES e com pós graduaçao urbanismo e design de interiores, Priscila Maciel construiu sua reputação na Grande Vitória criando projetos que unem funcionalidade, beleza e a identidade única de cada cliente.</p>
+    <p>Cada projeto nasce de uma escuta profunda — do espaço, da luz, do ritmo de vida de quem vai habitar. O resultado são ambientes que transcendem a função e se tornam extensões da alma de seus moradores.</p>
+    <div class="about-stats">
+      <div><div class="stat-num">10+</div><div class="stat-label">Anos</div></div>
+      <div><div class="stat-num">40+</div><div class="stat-label">Projetos</div></div>
+      <div><div class="stat-num">5★</div><div class="stat-label">Avaliação</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="testimonials" id="depoimentos">
+  <div class="t-header">
+    <div>
+      <div class="section-eyebrow">Depoimentos</div>
+      <h2 class="section-title">O que dizem<br>os <em>clientes</em></h2>
+    </div>
+    <div class="arrow-btns">
+      <button class="arrow-btn" onclick="slide(-1)">←</button>
+      <button class="arrow-btn" onclick="slide(1)">→</button>
+    </div>
+  </div>
+  <div class="t-track-wrap">
+    <div class="t-track" id="track">
+
+      <div class="t-card">
+        <span class="card-quote">"</span>
+        <div class="card-author">
+          <div class="author-avatar">T</div>
+          <div><div class="author-name">Thiago Menezes</div><div class="author-date">Agosto · 2024</div></div>
+          <svg class="google-g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        </div>
+        <div class="card-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><div class="verified">✓</div></div>
+        <p class="card-text">Confesso que tinha receio de reformar, mas a Priscila deixou tudo muito leve e tranquilo. O cuidado com os detalhes e o acompanhamento durante todo o processo fizeram toda a diferença. Hoje olho para minha casa e sinto orgulho de cada cantinho.</p>
+      </div>
+
+      <div class="t-card">
+        <span class="card-quote">"</span>
+        <div class="card-author">
+          <div class="author-avatar">C</div>
+          <div><div class="author-name">Camila Fernandes</div><div class="author-date">Novembro · 2023</div></div>
+          <svg class="google-g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        </div>
+        <div class="card-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><div class="verified">✓</div></div>
+        <p class="card-text">Desde a primeira reunião senti que meu apartamento estaria em boas mãos. O projeto ficou exatamente com a nossa personalidade. Acompanhar cada etapa trouxe muita segurança. Ficamos apaixonados pelo resultado final.</p>
+      </div>
+
+      <div class="t-card">
+        <span class="card-quote">"</span>
+        <div class="card-author">
+          <div class="author-avatar">P</div>
+          <div><div class="author-name">Patrícia Nogueira</div><div class="author-date">Fevereiro · 2025</div></div>
+          <svg class="google-g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        </div>
+        <div class="card-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><div class="verified">✓</div></div>
+        <p class="card-text">Escolher a Priscila foi uma das melhores decisões que tomamos. Conseguiu transformar nossas ideias em um projeto lindo, funcional e cheio de personalidade. Sempre disponível, paciente e cuidadosa. O resultado ficou impecável.</p>
+      </div>
+
+      <div class="t-card">
+        <span class="card-quote">"</span>
+        <div class="card-author">
+          <div class="author-avatar">R</div>
+          <div><div class="author-name">Ricardo Alves</div><div class="author-date">Março · 2024</div></div>
+          <svg class="google-g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        </div>
+        <div class="card-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><div class="verified">✓</div></div>
+        <p class="card-text">A Priscila tem um talento raro de entender o que você quer antes mesmo de você saber explicar. O processo foi muito transparente e o projeto superou todas as nossas expectativas. Uma experiência que recomendo sem hesitar.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="t-dots" id="dots">
+    <button class="dot active" onclick="goTo(0)"></button>
+    <button class="dot" onclick="goTo(1)"></button>
+  </div>
+  <div class="rating-bar">
+    <div class="rating-num">5.0</div>
+    <div>
+      <div class="card-stars" style="margin-bottom:4px"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <div class="rating-count-label">Avaliação Google</div>
+    </div>
+    <div class="rating-div"></div>
+    <div><div class="rating-count">28+</div><div class="rating-count-label">Avaliações</div></div>
+    <div class="rating-div"></div>
+    <div><div class="rating-count">100%</div><div class="rating-count-label">Recomendam</div></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato">
+  <div class="contact-left">
+    <div class="section-eyebrow">Inicie um Projeto</div>
+    <h2 class="section-title">Vamos criar<br><em>algo</em><br>extraordinário</h2>
+    <p>Aceito um número limitado de projetos por ano para garantir atenção plena a cada cliente. Entre em contato para uma conversa inicial sem compromisso.</p>
+    <div class="contact-info">
+      <div class="contact-item"><div class="c-dot"></div><div class="c-text">(27) 99279-2600</div></div>
+      <div class="contact-item"><div class="c-dot"></div><div class="c-text">Grande Vitória, Espírito Santo</div></div>
+      <div class="contact-item"><div class="c-dot"></div><div class="c-text">@priscila.maciel.arq</div></div>
+    </div>
+  </div>
+  <div class="contact-form">
+    <div class="form-field">
+      <label>Seu Nome</label>
+      <input type="text" placeholder="Nome completo">
+    </div>
+    <div class="form-field">
+      <label>Telefone / WhatsApp</label>
+      <input type="tel" placeholder="(27) 9 0000-0000">
+    </div>
+    <div class="form-field">
+      <label>Tipo de Projeto</label>
+      <select>
+        <option value="" disabled selected>Residencial, Comercial, Interiores...</option>
+        <option>Residencial</option>
+        <option>Comercial</option>
+        <option>Interiores</option>
+        <option>Hotelaria</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label>Sobre o Projeto</label>
+      <textarea placeholder="Conte-me sobre sua visão..."></textarea>
+    </div>
+    <button class="form-submit" onclick="submitForm()">Enviar Briefing →</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Priscila <span>·</span> Maciel</div>
+  <ul class="footer-links">
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <div class="footer-copy">© 2025 — Arquitetura & Design · Grande Vitória, ES</div>
+</footer>
+
+<!-- WHATSAPP FIXO -->
+<a class="whatsapp-btn" href="https://wa.me/5527992792600" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script src="projetos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

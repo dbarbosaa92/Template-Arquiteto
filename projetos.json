@@ -1,0 +1,124 @@
+{
+  "projetos": [
+    {
+      "id": "residencia-pedreira",
+      "titulo": "Residência Pedreira",
+      "subtitulo": "Sofisticação e funcionalidade em harmonia",
+      "descricao": "Projeto residencial em Vitória que une sofisticação e funcionalidade, com ambientes pensados para o cotidiano de seus moradores. Cada detalhe foi cuidadosamente estudado para criar uma experiência única entre forma, luz e identidade.",
+      "categoria": "Residencial",
+      "destaque": true,
+      "atributos": {
+        "local": "Vitória",
+        "estado": "ES",
+        "ano": 2024,
+        "area": "",
+        "status": "Concluído"
+      },
+      "fotoPrincipal": "public/exemplo%201/SaveClip.App_669829934_18581054071051231_5601509764511436306_n.jpg",
+      "fotos": [
+        "public/exemplo%201/SaveClip.App_669829934_18581054071051231_5601509764511436306_n.jpg"
+      ],
+      "tags": ["residencial", "interiores", "iluminação natural"]
+    },
+    {
+      "id": "atelie-beira-mar",
+      "titulo": "Ateliê Beira-Mar",
+      "subtitulo": "Design contemporâneo à beira da orla",
+      "descricao": "Espaço comercial em Vila Velha com design contemporâneo e identidade marcante. O projeto explora a relação com o mar através de materiais naturais e paleta de cores que remetem à paisagem costeira.",
+      "categoria": "Comercial",
+      "destaque": false,
+      "atributos": {
+        "local": "Vila Velha",
+        "estado": "ES",
+        "ano": 2023,
+        "area": "",
+        "status": "Concluído"
+      },
+      "fotoPrincipal": "public/exemplo%201/SaveClip.App_670348712_18581054098051231_5000548187495357446_n.jpg",
+      "fotos": [
+        "public/exemplo%201/SaveClip.App_670348712_18581054098051231_5000548187495357446_n.jpg"
+      ],
+      "tags": ["comercial", "contemporâneo", "orla"]
+    },
+    {
+      "id": "casa-jardim-imperial",
+      "titulo": "Casa Jardim Imperial",
+      "subtitulo": "Integração entre interiores e natureza",
+      "descricao": "Residência na Serra com integração harmoniosa entre interiores e áreas externas. O projeto valoriza a vegetação local e a ventilação natural, criando ambientes frescos e acolhedores.",
+      "categoria": "Residencial",
+      "destaque": false,
+      "atributos": {
+        "local": "Serra",
+        "estado": "ES",
+        "ano": 2023,
+        "area": "",
+        "status": "Concluído"
+      },
+      "fotoPrincipal": "public/exemplo%201/SaveClip.App_671191101_18581054080051231_4841099227377279074_n.jpg",
+      "fotos": [
+        "public/exemplo%201/SaveClip.App_671191101_18581054080051231_4841099227377279074_n.jpg"
+      ],
+      "tags": ["residencial", "jardim", "integração"]
+    },
+    {
+      "id": "cobertura-panoramica",
+      "titulo": "Cobertura Panorâmica",
+      "subtitulo": "Alto padrão com vista privilegiada",
+      "descricao": "Cobertura em Guarapari com vista panorâmica e interiores de alto padrão. O desafio foi criar ambientes que dialogassem com a paisagem sem competir com ela, resultando em um projeto atemporal.",
+      "categoria": "Interiores",
+      "destaque": false,
+      "atributos": {
+        "local": "Guarapari",
+        "estado": "ES",
+        "ano": 2022,
+        "area": "",
+        "status": "Concluído"
+      },
+      "fotoPrincipal": "public/exemplo%201/SaveClip.App_670530697_18581054089051231_4668185974839278143_n.jpg",
+      "fotos": [
+        "public/exemplo%201/SaveClip.App_670530697_18581054089051231_4668185974839278143_n.jpg"
+      ],
+      "tags": ["interiores", "cobertura", "vista panorâmica"]
+    },
+    {
+      "id": "boutique-jardins",
+      "titulo": "Boutique Jardins",
+      "subtitulo": "Exclusividade e requinte em cada detalhe",
+      "descricao": "Boutique hotel em Vitória com ambientes que transmitem exclusividade e requinte. Cada espaço foi projetado para proporcionar uma experiência memorável, equilibrando conforto e estética.",
+      "categoria": "Hotelaria",
+      "destaque": false,
+      "atributos": {
+        "local": "Vitória",
+        "estado": "ES",
+        "ano": 2022,
+        "area": "",
+        "status": "Concluído"
+      },
+      "fotoPrincipal": "public/exemplo%201/SaveClip.App_670150233_18581054119051231_4198192532826131183_n.jpg",
+      "fotos": [
+        "public/exemplo%201/SaveClip.App_670150233_18581054119051231_4198192532826131183_n.jpg"
+      ],
+      "tags": ["hotelaria", "boutique", "luxo"]
+    },
+    {
+      "id": "residencia-serena",
+      "titulo": "Residência Serena",
+      "subtitulo": "Ambientes integrados e luz natural privilegiada",
+      "descricao": "Residência contemporânea em Vitória com ambientes integrados e iluminação natural privilegiada. O projeto explora a fluidez entre os espaços sociais, criando uma atmosfera de serenidade e elegância.",
+      "categoria": "Residencial",
+      "destaque": false,
+      "atributos": {
+        "local": "Vitória",
+        "estado": "ES",
+        "ano": 2023,
+        "area": "",
+        "status": "Concluído"
+      },
+      "fotoPrincipal": "public/exemplo%201/SaveClip.App_670810836_18581054110051231_2853868055997836670_n.jpg",
+      "fotos": [
+        "public/exemplo%201/SaveClip.App_670810836_18581054110051231_2853868055997836670_n.jpg"
+      ],
+      "tags": ["residencial", "contemporâneo", "integração"]
+    }
+  ]
+}
